@@ -29,6 +29,8 @@ It's nearly time for [Benjify Wrapped](/blog/category/wrapped/), my annual round
 
 I don't know Kneecap's music very well, but we don't get many gigs of this scale in Swansea so I'm voting with my feet/wallet.
 
+Pretty cool to have a lineup that will include Irish, Welsh and English rapping too. 
+
 ## Bookmarks
 
 - [40. Out in the wild by Iain Broome](https://www.clearlanguage.club/40-out-in-the-wild/)
