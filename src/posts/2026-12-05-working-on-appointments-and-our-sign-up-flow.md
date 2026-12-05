@@ -29,7 +29,7 @@ It's nearly time for [Benjify Wrapped](/blog/category/wrapped/), my annual round
 
 I don't know Kneecap's music very well, but we don't get many gigs of this scale in Swansea so I'm voting with my feet/wallet.
 
-Pretty cool to have a lineup that will include Irish, Welsh and English rapping too. 
+Pretty cool to have a lineup that will include Irish, Welsh, English and possibly Arabic rapping.
 
 ## Bookmarks
 
