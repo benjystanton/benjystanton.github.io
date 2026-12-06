@@ -1,26 +1,36 @@
-<div class="container"><a href="#main-content" class="skip-link">Skip to content</a></div>
+<div class="container">
+  {% if lang == 'cy' %}
+    <a href="#prif-gynnwys" class="skip-link margin-right-1">Neidio i'r prif gynnwys</a>
+    <a href="/" class="skip-link" rel="alternate" lang="en" hreflang="en">English</a>
+  {% else %}
+    <a href="#main-content" class="skip-link margin-right-1">Skip to content</a>
+    <a href="/cy/" class="skip-link" rel="alternate" lang="cy" hreflang="cy">Cymraeg</a>
+  {% endif %}
+</div>
 <header class="header" role="banner">
   <div class="container">
     <div class="header__name">
-      <a class="header__link" href="{{ site.baseurl }}/"><img class="u-photo" src="/images/benjy-stanton-2025.jpeg" width="24" height="24" alt="White man with a beard, wearing a baseball cap and smiling">Benjy Stanton</a>
+      <a class="header__link" href="{{ site.baseurl }}/"><img class="u-photo" src="/images/benjy-stanton-2025.jpeg" width="24" height="24" alt="">Benjy Stanton</a>
     </div>
-    <div class="header__content">
-      <nav aria-label="Primary navigation">
-        <ul class="header_navigation-list">
-          <li class="header__navigation-item">
-            <a{% if page.url=='/' %} aria-current="page" {% endif %} href="/">Home</a>
-          </li>
-          <li class="header__navigation-item">
-            <a{% if page.url=='/about/' %} aria-current="page" {% endif %} href="/about/">About</a>
-          </li>
-          <li class="header__navigation-item">
-            <a{% if page.url=='/blog/' %} aria-current="page" {% endif %} href="/blog/">Blog</a>
-          </li>
-          <li class="header__navigation-item">
-            <a{% if page.url=='/style-guide/' %} aria-current="page" {% endif %} href="/style-guide/">Style guide</a>
-          </li>
-        </ul>
-      </nav>
-    </div>
+    {% if lang != 'cy' %}
+      <div class="header__content">
+        <nav aria-label="Primary navigation">
+          <ul class="header_navigation-list">
+            <li class="header__navigation-item">
+              <a {% if page.url=='/' %} aria-current="page" {% endif %} href="/">Home</a>
+            </li>
+            <li class="header__navigation-item">
+              <a {% if page.url=='/about/' %} aria-current="page" {% endif %} href="/about/">About</a>
+            </li>
+            <li class="header__navigation-item">
+              <a {% if page.url=='/blog/' %} aria-current="page" {% endif %} href="/blog/">Blog</a>
+            </li>
+            <li class="header__navigation-item">
+              <a {% if page.url=='/style-guide/' %} aria-current="page" {% endif %} href="/style-guide/">Style guide</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    {% endif %}
   </div>
 </header>

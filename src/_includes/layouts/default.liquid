@@ -1,9 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+{% if lang == 'cy' %}
+<html lang="cy" dir="ltr">
+{% else %}
+<html lang="en-gb" dir="ltr">
+{% endif %}
 {% include 'partials/head.html' %}
 <body>
 {% include 'partials/header.html' %}
+{% if lang == 'cy' %}
+<main class="container" id="prif-gynnwys">
+{% else %}
 <main class="container" id="main-content">
+{% endif %}
 {{ content }}
 </main>
 {% include 'partials/footer.html' %}
