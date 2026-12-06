@@ -351,6 +351,9 @@ th, td {
 .margin-top-0 {
     margin-top: 0;
 }
+.margin-right-1 {
+    margin-right: 1em;
+}
 .big-data {
     display: block;
     font-size: 5em;
