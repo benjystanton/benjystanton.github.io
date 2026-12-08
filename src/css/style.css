@@ -196,6 +196,10 @@ th, td {
     }
 }
 /* Header */
+.header__language-bar {
+    display: flex;
+    justify-content: space-between;
+}
 .skip-link {
     font-size: 0.8em;
 }
@@ -256,6 +260,20 @@ th, td {
     .header__navigation-item a:visited {
         color: #e3f0fe;
     }
+}
+/* Language navigation */
+.language_navigation {
+    display: inline-block;
+}
+.language_navigation-list {
+    margin: 0;
+    padding: 0;
+    font-size: 0.8em;
+}
+.language_navigation-item {
+    display: inline-block;
+    margin-right: 0.5em;
+    margin-bottom: 0;
 }
 /* Footer */
 .footer {
