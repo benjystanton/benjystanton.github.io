@@ -1,13 +1,25 @@
-<div class="container">
-  {% if lang == 'cy' %}
-    <a href="#prif-gynnwys" class="skip-link margin-right-1">Neidio i'r prif gynnwys</a>
-    <a href="/" class="skip-link" rel="alternate" lang="en" hreflang="en">English</a>
-  {% else %}
-    <a href="#main-content" class="skip-link margin-right-1">Skip to main content</a>
-    {% if page.url=='/' %}<a href="/cy/" class="skip-link" rel="alternate" lang="cy" hreflang="cy">Cymraeg</a>{% endif %}
-  {% endif %}
-</div>
 <header class="header" role="banner">
+  <div class="container header__language-bar">
+    {% if lang == 'cy' %}
+      <a href="#prif-gynnwys" class="skip-link">Neidio i'r prif gynnwys</a>
+      <nav class="language_navigation" aria-label="Language">
+          <ul class="language_navigation-list">
+            <li class="language_navigation-item"><a href="/" rel="alternate" lang="en" hreflang="en">English</a></li>
+            <li class="language_navigation-item"><span aria-current="true" lang="cy">Cymraeg</span></li>
+          </ul>
+        </nav>
+    {% else %}
+      <a href="#main-content" class="skip-link margin-right-1">Skip to main content</a>
+      {% if page.url == '/' %}
+        <nav class="language_navigation" aria-label="Language">
+          <ul class="language_navigation-list">
+            <li class="language_navigation-item"><span aria-current="true" lang="en">English</span></li>
+            <li class="language_navigation-item"><a href="cy" rel="alternate" lang="cy" hreflang="cy">Cymraeg</a></li>
+          </ul>
+        </nav>
+      {% endif %}
+    {% endif %}
+  </div>
   <div class="container">
     <div class="header__name">
       <a class="header__link" href="{{ site.baseurl }}/"><img class="u-photo" src="/images/benjy-stanton-2025.jpeg" width="24" height="24" alt="">Benjy Stanton</a>
