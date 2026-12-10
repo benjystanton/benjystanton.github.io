@@ -390,6 +390,7 @@ th, td {
 .big-data-list {
     display: flex;
     flex-wrap: wrap;
+    column-gap: 1em;
     padding: 0;
 }
 
@@ -397,4 +398,8 @@ th, td {
     list-style-type: none;
     flex-grow: 1;
     font-weight: bold;
+}
+
+.big-data-list .panel {
+    margin-right: 0;
 }
