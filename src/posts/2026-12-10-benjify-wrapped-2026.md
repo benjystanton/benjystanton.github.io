@@ -22,7 +22,7 @@ image-alt: "A crowd watching a gig. Hands are waving in the air as bright lights
 <li class="panel panel--border"><span class="big-data">15</span> standing</li>
 <li class="panel panel--border"><span class="big-data">0</span> seated</li>
 <li class="panel panel--border"><span class="big-data big-data--bigger">38</span> acts</li>
-<li class="panel panel--border"><span class="big-data big-data--bigger">5</span> Welsh language acts<span class="big-data big-data--smaller">🏴󠁧󠁢󠁷󠁬󠁳󠁿</span></li>
+<li class="panel panel--border"><span class="big-data big-data--bigger">5</span> Welsh language acts <span class="big-data big-data--smaller">🏴󠁧󠁢󠁷󠁬󠁳󠁿</span></li>
 <li class="panel panel--border"><span class="big-data">1</span> Irish language act</li>
 <li class="panel panel--border"><span class="big-data">0</span> cover bands</li>
 <li class="panel panel--border"><span class="big-data  big-data--bigger">12</span> indoor</li>
