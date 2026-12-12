@@ -2,12 +2,19 @@
   <div class="container">
     <hr>
     <ul class="footer__inline-list">
-      <li class="footer__inline-list-item"><a href="{{ site.url }}/feed.xml">RSS feed</a></li>
-      <li class="footer__inline-list-item"><a href="/blogroll/">Blogroll</a></li>
-      <li class="footer__inline-list-item"><a href="/now/">Now</a></li>
+      {% if lang == 'cy' %}
+      <li class="footer__inline-list-item"><a href="{{ site.url }}/feed.xml">RSS</a></li>
+      <li class="footer__inline-list-item"><a href="/cy/rhestr-blogiau/">Rhestr blogiau</a></li>
       <li class="footer__inline-list-item"><a href="/uses/">Uses</a></li>
       <li class="footer__inline-list-item"><a href="/sitemap/">Sitemap</a></li>
       <li class="footer__inline-list-item"><a href="/license/">License</a></li>
+      {% else %}
+      <li class="footer__inline-list-item"><a href="{{ site.url }}/feed.xml">RSS</a></li>
+      <li class="footer__inline-list-item"><a href="/blogroll/">Blogroll</a></li>
+      <li class="footer__inline-list-item"><a href="/uses/">Uses</a></li>
+      <li class="footer__inline-list-item"><a href="/sitemap/">Sitemap</a></li>
+      <li class="footer__inline-list-item"><a href="/license/">License</a></li>
+      {% endif %}
     </ul>
   </div>
 </footer>
