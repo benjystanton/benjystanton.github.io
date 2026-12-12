@@ -12,18 +12,16 @@
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
   <link rel="manifest" href="/site.webmanifest">
-  <!-- Webmentions -->
-  <link rel="webmention" href="https://webmention.io/www.benjystanton.co.uk/webmention">
   <!-- Open Graph data -->
   <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:title" content="{% if title %}{{ title }}{% else %}Benjy Stanton{% endif %}">
   {% if excerpt %}<meta property="og:description" content="{{ excerpt }}">{% else %}<meta property="og:description" content="{{ site.description }}"> {% endif %}
   <meta property="og:site_name" content="{{ site.name }}">
-  {% if lang == 'cy' %}
+  {%- if lang == 'cy' %}
   <meta property="og:locale" content="cy_GB">
   {% else %}
   <meta property="og:locale" content="en_GB">
   {% endif %}
-  {% if image %}<meta property="og:image" content="{{ site.url }}/images/{{ image }}">{% endif %}
-  {% if image-alt %}<meta property="og:image:alt" content="{{ image-alt }}">{% endif %}
+  {%- if image %}<meta property="og:image" content="{{ site.url }}/images/{{ image }}">{% endif %}
+  {%- if image-alt %}<meta property="og:image:alt" content="{{ image-alt }}">{% endif %}
 </head>
